@@ -156,7 +156,7 @@ I love exploring new AI tools and turning creative ideas into practical projects
 <!-- ===================== COLLABORATION ===================== -->
 ## 🤝 Open to Collaborate On
 
-- 🌍 Open-source projects
+- 
 - 💻 Freelance opportunities
 - 🔬 Research projects
 - 💡 Startup ideas
